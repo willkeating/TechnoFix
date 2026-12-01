@@ -1,0 +1,77 @@
+/* Roadside photography frames the main action on the homepage. */
+main .hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  min-height: clamp(420px, 49vw, 630px);
+  margin-bottom: 24px;
+  padding: clamp(28px, 5vw, 76px);
+  border: 1px solid #2a3c59;
+  border-radius: 24px;
+  background-color: #0b1023;
+  background-image:
+    linear-gradient(90deg, rgb(3 8 20 / 88%), rgb(3 8 20 / 60%) 34%, transparent 72%),
+    linear-gradient(0deg, rgb(3 8 20 / 50%), transparent 45%),
+    url('./technofix-roadside.jpg');
+  background-position: center;
+  background-size: cover;
+  overflow: hidden;
+}
+
+main .hero > :first-child {
+  max-width: 530px;
+}
+
+main .hero .buddy {
+  display: none;
+}
+
+main .hero .eyebrow {
+  color: #c1c4ff;
+  letter-spacing: 0.12em;
+}
+
+main .hero h1 {
+  margin: 20px 0 18px;
+  color: #fff;
+  font-size: clamp(42px, 5vw, 70px);
+  text-wrap: balance;
+}
+
+main .hero h1 em {
+  color: #a497ff;
+}
+
+main .hero p {
+  max-width: 400px;
+  margin-bottom: 26px;
+  color: #d5e0f1;
+  font-size: clamp(16px, 1.65vw, 20px);
+}
+
+main .hero .button {
+  border-radius: 999px;
+}
+
+main .hero .button.secondary {
+  background: rgb(10 17 32 / 85%);
+}
+
+@media (max-width: 740px) {
+  main .hero {
+    align-content: end;
+    min-height: 620px;
+    padding: 26px 22px;
+    border-radius: 18px;
+    background-image:
+      linear-gradient(0deg, #060b19 0%, rgb(6 11 25 / 95%) 34%, transparent 72%),
+      url('./technofix-roadside.jpg');
+    background-position: center, 72% top;
+    background-repeat: no-repeat;
+    background-size: cover, auto 70%;
+  }
+
+  main .hero .button {
+    min-width: 112px;
+  }
+}

@@ -1,0 +1,8 @@
+.bootstrap/
+node_modules/
+dist/
+*.sqlite3*
+__pycache__/
+*.tmp
+
+.idea/
