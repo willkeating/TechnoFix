@@ -1,10 +1,10 @@
 # TechnoFix
 
-Team 16's Milestone 4 roadside repair prototype. The application uses React, Tailwind CSS, and Vite with a Python API and MongoDB. The team's Figma exports are in `design-reference/`.
+Team 16's final roadside repair application. The application uses React, Tailwind CSS, and Vite with a Python API and MongoDB.
 
 ## Run the packaged website
 
-The ZIP includes a ready-to-serve frontend in `dist/`. Start a local MongoDB server, or set `MONGODB_URI` to your MongoDB connection string. Then open a terminal in this folder:
+Build the frontend before starting the Python server. The compiled frontend will be generated in dist/. Start a local MongoDB server, or set `MONGODB_URI` to your MongoDB connection string. Then open a terminal in this folder:
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -19,6 +19,7 @@ Requires Node.js 22+, Python 3.11+, and MongoDB. Start MongoDB on localhost or s
 
 ```powershell
 npm install
+npm run build
 python -m pip install -r requirements.txt
 python server.py
 ```
