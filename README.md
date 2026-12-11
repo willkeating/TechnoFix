@@ -7,6 +7,8 @@ Team 16's final roadside repair application. The application uses React, Tailwin
 Build the frontend before starting the Python server. The compiled frontend will be generated in dist/. Start a local MongoDB server, or set `MONGODB_URI` to your MongoDB connection string. Then open a terminal in this folder:
 
 ```powershell
+npm install
+npm run build
 python -m pip install -r requirements.txt
 python server.py
 ```
@@ -19,7 +21,6 @@ Requires Node.js 22+, Python 3.11+, and MongoDB. Start MongoDB on localhost or s
 
 ```powershell
 npm install
-npm run build
 python -m pip install -r requirements.txt
 python server.py
 ```
